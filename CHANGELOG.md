@@ -448,7 +448,7 @@ they are always project-scoped).
 ## [2.6.1] — 2026-08-27
 
 ### Fixed
-- **Prompt 1 skipped Homebrew — which just moved the wall to Prompt 3.** Khoa's catch:
+- **Prompt 1 skipped Homebrew — which just moved the wall to Prompt 3.** Caught in review:
   the install prompt later tells Claude Code to add Node/rsync "with my package manager",
   and on a Mac that package manager *is* Homebrew — whose own installation needs an
   interactive password only the client can type, in their own Terminal, during the
@@ -507,7 +507,7 @@ not being used.
 
 ## [2.4.16] — 2026-08-27
 
-**The bootstrap now runs in ordinary Claude.** Khoa's catch: the guide's first prompt
+**The bootstrap now runs in ordinary Claude.** Caught in review: the guide's first prompt
 assumed Claude Code, but Claude Code can't be the guide for installing Claude Code — and
 a non-technical client starts from the chat they already have.
 
@@ -575,7 +575,7 @@ a non-technical client starts from the chat they already have.
 ## [2.4.13] — 2026-08-27
 
 **The setup guide becomes a four-prompt journey.** Rewritten for the actual audience —
-CEOs, sales, marketing — after Khoa's feedback: everything prompt-driven, nothing that
+CEOs, sales, marketing — after review feedback: everything prompt-driven, nothing that
 assumes the reader runs commands or wants to.
 
 ### Changed
